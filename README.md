@@ -10,3 +10,5 @@ Graphic Designer & Digital Creator · Built by Ride Bangla IT Team
 ## বসানো আছে (সব ছবি)
 about-portrait.jpg, tabassum-nisha-hero.webp, ridebangla-logo.png, certificate.png, logo-ridebangla, logo-it-team, logo-tools, logo-studio, nfc-card-front, nfc-card-back, work-together-banner.jpg, workspace-banner.jpg, share-cover.jpg
 
+
+Redeploy trigger: 2026-12-01
